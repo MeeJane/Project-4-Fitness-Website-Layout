@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style_fitness_home.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Fitness Center">
+        </div>
+
+        <!-- Menu -->
+        <div class="mid">
+            <nav class="menu">
+                <a href="fitness_home.html">Home</a>
+                <a href="home_program.html">Programs</a>
+                <a href="tracking-home-weekly.html">Tracking</a>
+                <a href="subscription.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact_us.html">Contact us</a>
+            </nav>
+
+
+            <div class="search-box">
+                <input type="text" placeholder="Search programs" onfocus="this.placeholder='Weightloss Program'"
+                    onblur="this.placeholder='Search programs'">
+                <img src="images/lens.png" alt="Search">
+            </div>
+        </div>
+
+
+        <button class="register-btn"><a href="register.html"> Register</a></button>
+        </div>
+    </header>
+    <div class="home">
+        <section class="home-hero">
+            <div class="home-hero-overlay"></div>
+
+            <div class="home-hero-content">
+                <h1 class="home-hero-title">
+                    Transform Your Body<br>
+                    <span>Lead Your Life</span>
+                </h1>
+                <div class="btn-ratings-flex">
+                    <div class="home-hero-actions">
+                        <a href="#" class="home-hero-btn home-primary">Start Journey</a>
+                        <a href="#" class="home-hero-btn home-secondary">
+                            Enquiry <span>➜</span>
+                        </a>
+                    </div>
+
+                    <div class="home-hero-rating">
+                        <div class="home-hero-avatars">
+                            <img src="images/hero-avatar-1.jpg" alt="avatar" style="width: 77px;height: 77px;">
+                            <img src="images/hero-avatar-2.jpg" alt="" style="width: 69px;height: 69px;">
+                            <img src="images/hero-avatar-3.jpg" alt="" style="width: 60px;height: 60px;">
+                            <img src="images/hero-avatar-4.jpg" alt="" style="width: 52px;height: 52px;">
+                            <div class="home-hero-plus" style="width: 44px;height: 44px;">+</div>
+                        </div>
+
+                        <div class="home-hero-rating-text">
+                            <p>4.9k Ratings+</p>
+                            <span>Trusted by 50k customers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="home-hero-desc">
+                    A personalized fitness journey designed to help you build strength,
+                    burn fat and boost confidence — with expert trainers, proven programs
+                    and real results.
+                </p>
+            </div>
+        </section>
+
+
+        <section id="home-choose-section">
+            <h2 class="home-choose-title">Why Choose Us</h2>
+
+            <div class="home-choose-cards">
+
+                <figure class="home-choose-card">
+                    <img src="images/home-trainer.jpg" alt="Expert Trainers">
+                    <figcaption>Expert Trainers</figcaption>
+                </figure>
+
+                <figure class="home-choose-card">
+                    <img src="images/home-options.png" alt="Flexible Options">
+                    <figcaption>Flexible Options</figcaption>
+                </figure>
+
+                <figure class="home-choose-card">
+                    <img src="images/home-track.png" alt="Cutting Edge Tracking">
+                    <figcaption>Cutting-Edge Tracking</figcaption>
+                </figure>
+
+                <figure class="home-choose-card">
+                    <img src="images/home-commun.png" alt="Community Support">
+                    <figcaption>Community Support</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <section class="home-about-section">
+            <div class="home-about-container">
+
+                <!-- Left Image -->
+                <div class="home-about-image">
+                    <img src="images/home-abt.png" alt=" Gym">
+                </div>
+
+                <!-- Right Content -->
+                <div class="home-about-content">
+                    <h2 class="home-about-title">About us</h2>
+
+                    <p class="home-about-text">
+                        we’re passionate about helping you become the strongest
+                        version of yourself With certified trainers science-backed
+                        programs and a community that motivates you every step of
+                        the way we make fitness simple accessible and effective —
+                        for everyone.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="pop-pgms">
+
+
+            <section class="prefix-popular-section">
+                <h2 class="prefix-popular-title">Popular Programs</h2>
+
+                <div class="prefix-popular-cards">
+
+                    <!-- Card 1 -->
+                    <div class="prefix-popular-card">
+                        <div class="prefix-popular-fav" onclick="toggleHeart(this)">
+                            ❤
+                        </div>
+
+                        <h3 class="prefix-popular-card-title">Yoga for Beginners</h3>
+                        <p class="prefix-popular-card-subtitle">6 weeks</p>
+
+                        <img src="images/home-pop-1.png" class="prefix-popular-image" alt="Yoga">
+
+                        <p class="prefix-popular-desc">Improve Flexibility</p>
+                        <p class="prefix-popular-trainer">Trainer : Thompson</p>
+                        <p class="prefix-popular-price">Rupees:2500/Month</p>
+
+                        <button class="prefix-popular-btn">Start now</button>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="prefix-popular-card">
+                        <div class="prefix-popular-fav" onclick="toggleHeart(this)">
+                            ❤
+                        </div>
+
+                        <h3 class="prefix-popular-card-title">HIIT & Cross fit</h3>
+                        <p class="prefix-popular-card-subtitle">6 weeks</p>
+
+                        <img src="images/home-pop-2.png" class="prefix-popular-image" alt="HIIT">
+
+                        <p class="prefix-popular-desc">Improve Flexibility</p>
+                        <p class="prefix-popular-trainer">Trainer : Thompson</p>
+                        <p class="prefix-popular-price">Rupees:2500/Month</p>
+
+                        <button class="prefix-popular-btn">Start now</button>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="prefix-popular-card">
+                        <div class="prefix-popular-fav" onclick="toggleHeart(this)">
+                            ❤
+                        </div>
+
+                        <h3 class="prefix-popular-card-title" style="font-family: 'monospace';">Nutrition for beginners
+                        </h3>
+                        <p class="prefix-popular-card-subtitle">6 weeks</p>
+
+                        <img src="images/home-pop-3.png" class="prefix-popular-image" alt="Nutrition">
+
+                        <p class="prefix-popular-desc">Improve Flexibility</p>
+                        <p class="prefix-popular-trainer">Trainer : Thompson</p>
+                        <p class="prefix-popular-price">Rupees:2500/Month</p>
+
+                        <button class="prefix-popular-btn">Start now</button>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="prefix-popular-card">
+                        <div class="prefix-popular-fav" onclick="toggleHeart(this)">
+                            ❤
+                        </div>
+
+                        <h3 class="prefix-popular-card-title" style="font-family: 'monospace';">Cardio</h3>
+                        <p class="prefix-popular-card-subtitle">6 weeks</p>
+
+                        <img src="images/home-pop-4.png" class="prefix-popular-image" alt="Cardio">
+
+                        <p class="prefix-popular-desc">Improve Flexibility</p>
+                        <p class="prefix-popular-trainer">Trainer : Thompson</p>
+                        <p class="prefix-popular-price">Rupees:2500/Month</p>
+
+                        <button class="prefix-popular-btn">Start now</button>
+                    </div>
+
+                </div>
+            </section>
+
+
+        </div>
+
+        <div class="subscription">
+
+            <section class="pricing">
+                <h1>Subscription</h1>
+
+                <div class="pricing-cards">
+
+                    <!-- BASIC PLAN -->
+                    <div class="card">
+                        <h2>Basic Plan</h2>
+                        <p class="price">$7<span>/Mon</span></p>
+
+                        <div class="trial black">No Free Trial</div>
+
+                        <ul style="margin-left: 20px;">
+                            <li class="yes">Limited Access only</li>
+                            <li class="no">Group challenges</li>
+                            <li class="no">All Resources</li>
+                            <li class="no">Nutrition tracking</li>
+                            <li class="no">Trainer support</li>
+                        </ul>
+
+                        <div class="btns">
+                            <button class="btn red">Subscribe Now</button>
+                            <button class="btn outline">View detail</button>
+                        </div>
+                    </div>
+
+                    <!-- PREMIUM PLAN -->
+                    <div class="card featured">
+                        <h2>Premium Plan</h2>
+                        <p class="price blue">$39<span>/Mon</span></p>
+
+                        <div class="trial blue">14 Days Free Trail</div>
+
+                        <ul>
+                            <li class="yes">Access to advanced workouts</li>
+                            <li class="yes">Group challenges</li>
+                            <li class="yes">All Resources</li>
+                            <li class="yes">Nutrition tracking</li>
+                            <li class="yes">Trainer support</li>
+                        </ul>
+
+                        <div class="btns" style="margin-left: -10px;">
+                            <button class="btn red">Subscribe Now</button>
+                            <button class="btn outline" style="flex: 0.7;">View detail</button>
+                        </div>
+                    </div>
+
+                    <!-- STANDARD PLAN -->
+                    <div class="card">
+                        <h2>Standard Plan</h2>
+                        <p class="price" style="color: red;">$19<span>/Mon</span></p>
+
+                        <div class="trial red">7 Days Free Trail</div>
+
+                        <ul style="margin-left: 20px;">
+                            <li class="yes">Access to advanced workouts</li>
+                            <li class="yes">Group challenges</li>
+                            <li class="no">All Resources</li>
+                            <li class="no">Nutrition tracking</li>
+                            <li class="no">Trainer support</li>
+                        </ul>
+
+                        <div class="btns">
+                            <button class="btn red">Subscribe Now</button>
+                            <button class="btn outline">View detail</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+
+        <section class="trainer-section">
+            <h2 class="trainer-title">Our Trainers</h2>
+
+            <div class="trainer-cards">
+
+                <!-- Card 1 -->
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="images/home-trainer-1.png" alt="Emma Thompson">
+                    </div>
+                    <h3 class="trainer-name">Emma Thompson</h3>
+                    <p class="trainer-text-spe"><b>Specialty:</b> Nutrition & Weight Loss</p>
+                    <p class="trainer-text"><b>Certifications:</b> ACE Certified Specialist</p>
+                    <p class="trainer-text"><b>Experience:</b> 7 years in nutrition + training</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="images/home-trainer-2.png" alt="John Carter">
+                    </div>
+                    <h3 class="trainer-name">John Carter</h3>
+                    <p class="trainer-text-spe"><b>Specialty:</b> Yoga & Mindfulness</p>
+                    <p class="trainer-text"><b>Certifications:</b>Yoga Alliance RYT-100</p>
+                    <p class="trainer-text"><b>Experience:</b> 6 years in holistic wellness</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="images/home-trainer-3.png" alt="Sophiyа Mart">
+                    </div>
+                    <h3 class="trainer-name">Sophiyа Mart</h3>
+                    <p class="trainer-text-spe"><b>Specialty:</b>Nutrition & Weight Loss</p>
+                    <p class="trainer-text"><b>Certifications:</b> ACE Certified Specialist</p>
+                    <p class="trainer-text"><b>Experience:</b> 7 years in nutrition + training</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="images/home-trainer-4.png" alt="David Thompson">
+                    </div>
+                    <h3 class="trainer-name">David Thompson</h3>
+                    <p class="trainer-text-spe"><b>Specialty:</b> HIIT & Cross fit</p>
+                    <p class="trainer-text"><b>Certifications:</b>Cross fit level 2 coach</p>
+                    <p class="trainer-text"><b>Experience:</b> 10 years in functional fitness</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="faq-section">
+            <h2 class="faq-title">Frequently Asked Questions (FAQ)</h2>
+
+            <div class="faq-container">
+
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>1. Do I need to be fit before joining?</span>
+                        <span class="faq-arrow">˄ </span>
+                    </div>
+                    <div class="faq-answer">
+                        Not at all! Our programs are designed for all levels — from beginners to advanced athletes.
+                        Trainers adjust workouts based on your ability.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>2. What types of classes do you offer?</span>
+                        <span class="faq-arrow">˄ </span>
+                    </div>
+                    <div class="faq-answer">
+                        We offer a wide range: HIIT, Strength Training, Yoga, Pilates, CrossFit, Spin,
+                        Zumba, Boxing, and more.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>3. Can I try a class before committing?</span>
+                        <span class="faq-arrow">˄ </span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! We offer a free trial class so you can experience our workouts before signing up.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>4. What equipment do I need for online classes?</span>
+                        <span class="faq-arrow">˄ </span>
+                    </div>
+                    <div class="faq-answer">
+                        Most classes require just a mat and comfortable workout gear.
+                        Some strength classes may recommend dumbbells or resistance bands.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="footer-top">
+
+            <!-- Logo -->
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="Fitness Center">
+            </div>
+
+            <div class="mid-foot">
+                <div class="mid-up">
+
+                    <!-- About Us -->
+                    <div class="footer-col">
+                        <h3>About Us</h3>
+                        <p>Who We Are</p>
+                        <p>Our Mission</p>
+                        <p>How It Works</p>
+                        <p>Success</p>
+                        <p>Courses</p>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <p>Browse</p>
+                        <p>Packages</p>
+                        <p>Categories</p>
+                        <p>Support</p>
+                        <p>Blog</p>
+                    </div>
+
+                    <!-- Feature -->
+                    <div class="footer-col">
+                        <h3>Feature</h3>
+                        <p>HIIT</p>
+                        <p>Strength Yoga</p>
+                        <p>Cardio</p>
+                        <p>Cycling</p>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="footer-col">
+                        <h3>Contact & Social</h3>
+                        <p>123 saik Street, Chennai, TN</p>
+                        <p>+91-7867980-688</p>
+                        <p>Fitness@Fitnesscenter.com</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p style="text-shadow: 1px 1px 10px black;">© 2025 Fitness center. All rights reserved.</p>
+                    <p><strong>Terms & Conditions</strong> | <strong>Privacy Policy</strong></p>
+                </div>
+            </div>
+            <div class="right-foot">
+                <!-- Image -->
+                <div class="footer-image">
+                    <img src="images/dumbell.png" alt="Workout">
+                </div>
+
+
+                <!-- Social Icons -->
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <img src="images/yt.png" alt="YouTube">
+                        <img src="images/google.png" alt="Google">
+                        <img src="images/fb.png" alt="Facebook">
+                        <img src="images/twit.png" alt="Twitter">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom -->
+
+    </footer>
+
+    <script>
+        function toggleHeart(element) {
+            if (element.style.color === "black") {
+                element.style.color = "transparent";
+            } else {
+                element.style.color = "black";
+            }
+        }
+    </script>
+
+    <script>
+        function toggleFaq(element) {
+    const faqItem = element.parentElement;
+    faqItem.classList.toggle("active");
+}
+
+    </script>
+
+
+
+</body>
+
+</html>

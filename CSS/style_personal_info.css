@@ -1,0 +1,221 @@
+
+
+.personal-info {
+    background: #f9f9f9;
+    padding: 40px;
+}
+
+/* Title */
+.personal-info .page-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Profile Image */
+.personal-info .profile-pic {
+    position: absolute;
+    top: 190px;
+    right: 60px;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+}
+
+/* Main Layout */
+.personal-info .account-container {
+    display: flex;
+    gap: 80px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* LEFT MENU */
+.personal-info .account-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+
+.personal-info .menu-item {
+    width: 362px;
+    padding: 32px;
+    border-radius: 18px;
+    text-align: center;
+    font-size: 22px;
+    text-decoration: none;
+    color: black;
+    background: white;
+    border: 1px solid #333;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+.personal-info .menu-item.active {
+    background: #ff3b30;
+    color: white;
+    border: 1px solid black
+}
+
+/* RIGHT FORM */
+.personal-info .account-form {
+    flex: 1;
+}
+
+.personal-info .row {
+    display: flex;
+    gap: 40px;
+}
+
+.personal-info .field {
+    margin-bottom: 30px;
+    flex: 1;
+}
+
+.personal-info .field label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 20px;
+    margin-left: 40px;
+    color: #323131;
+}
+
+.personal-info .field input {
+    width: 80%;
+    padding: 24px;
+    background: #ff3b30;
+    border-radius: 20px;
+    border: none;
+    font-size: 18px;
+    color: white;
+    border: 1px solid black;
+}
+
+.personal-info .field input::placeholder {
+    color: #c9c8c8;
+    margin-left: 40px;
+}
+
+/* UPDATE BUTTON */
+.personal-info .update-btn {
+    margin-top: 20px;
+    padding: 22px 70px;
+    background: #ff3b30;
+    color: white;
+    
+    border-radius: 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+
+    .personal-info {
+        padding: 20px;
+    }
+
+    /* Title */
+    .personal-info .page-title {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    /* Profile image */
+    .personal-info .profile-pic {
+        position: static;
+        display: block;
+        margin: 0 auto 30px;
+        width: 110px;
+        height: 110px;
+    }
+
+    /* Layout */
+    .personal-info .account-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /* Menu */
+    .personal-info .account-menu {
+        margin-left: 0;
+        margin-top: 0;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .personal-info .menu-item {
+        width: 100%;
+        max-width: 320px;
+        font-size: 18px;
+        padding: 22px;
+    }
+
+    /* Form */
+    .personal-info .row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .personal-info .field label {
+        margin-left: 0;
+        font-size: 16px;
+    }
+
+    .personal-info .field input {
+        width: 100%;
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    /* Button */
+    .personal-info .update-btn {
+        width: 100%;
+        padding: 16px;
+        font-size: 18px;
+        margin-top: 10px;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1366px) {
+
+    .personal-info {
+        padding: 30px;
+    }
+
+    .personal-info .page-title {
+        font-size: 28px;
+    }
+
+    /* Profile image */
+    .personal-info .profile-pic {
+        width: 130px;
+        height: 130px;
+        right: 40px;
+    }
+
+    .personal-info .account-container {
+        gap: 60px;
+    }
+
+    .personal-info .account-menu {
+        margin-left: 20px;
+    }
+
+    .personal-info .menu-item {
+        width: 320px;
+        font-size: 20px;
+        padding: 26px;
+    }
+
+    .personal-info .field label {
+        font-size: 18px;
+    }
+
+    .personal-info .field input {
+        width: 90%;
+        font-size: 17px;
+    }
+
+    .personal-info .update-btn {
+        padding: 18px 60px;
+        font-size: 19px;
+    }
+}

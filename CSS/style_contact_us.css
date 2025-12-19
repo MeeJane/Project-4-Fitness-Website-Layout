@@ -1,0 +1,266 @@
+body {
+    margin: 0;
+    
+    background: #f4f6f8;
+    font-family: "Inter", sans-serif;
+}
+.cont-hero{
+    width: 100vw;
+    height: 468px;
+    margin-top: 50px;
+}
+.cont-hero img{
+    width: 100%;
+    height: 100%;
+}
+
+/* MAIN GRID */
+.contact-section {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 60px;
+    max-width: 1300px;
+    margin: auto;
+    margin-left: 50px;
+    margin-top: 50px;
+    letter-spacing: 0.6px;
+}
+
+/* LEFT SIDE */
+.left-area {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 10px;
+    row-gap: 10px;
+    align-items: center;
+
+}
+
+.map-icon {
+    width: 150px;
+}
+
+.address h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+}
+
+.address p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    font-weight: 550;
+}
+
+/* IMAGE */
+.image-box {
+    grid-column: 1 / -1;
+    margin-top: 30px;
+}
+
+.image-box img {
+    width: 95%;
+    border-radius: 12px;
+    margin-left: 10px;
+}
+
+/* RIGHT SIDE */
+.right-area {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.follow{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.fol-img-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-right: 180px;
+}
+
+/* FOLLOW */
+.follow h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    
+}
+
+.follow p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-weight: 550;
+    padding-right: 90px;
+
+
+}
+
+
+
+.social-icons {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.social-icons img {
+    width: 34px;        /* control icon size */
+    height: 34px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Hover effect (optional) */
+.social-icons img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+
+/* HELP */
+
+.help p {
+    font-size: 1.25rem;
+    margin-bottom: 35px;
+    line-height: 1.5;
+    margin-left: -60px;
+    width: 120%;
+    font-weight: 550;
+
+}
+
+
+
+.help span {
+    font-weight: 600;
+}
+
+
+.help-text {
+    max-width: 1220px;
+    margin-top: 40px;
+    margin-left: 40px;
+    padding: 0 20px;
+    background: #f4f6f8; 
+}
+
+.help-text h2 {
+    
+    font-weight: 550;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+.help-text p {
+    font-size: 1.5rem;
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+    color: #111;
+    margin-left: 10px;
+}
+
+.help-text .intro {
+    margin-bottom: 100px; 
+}
+
+.help-text .desc {
+    font-size: 1.3rem;
+    margin-bottom: 60px; 
+    
+    
+}
+
+@media (max-width: 768px) {
+
+    /* HERO */
+    .cont-hero {
+        height: 220px;
+    }
+
+    /* GRID STACK */
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 0 20px;
+    }
+
+    /* LEFT AREA */
+    .left-area {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .map-icon {
+        width: 100px;
+        margin: auto;
+    }
+
+    .image-box img {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* RIGHT AREA */
+    .right-area {
+        gap: 30px;
+        align-items: center;
+    }
+
+    .follow {
+        align-items: center;
+        text-align: center;
+    }
+
+    .fol-img-text {
+        padding-right: 0;
+        justify-content: center;
+    }
+
+    .social-icons {
+        gap: 30px;
+    }
+
+    /* HELP */
+    .help p {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* HELP TEXT BLOCK */
+    .help-text {
+        margin-left: 0;
+        padding: 0 15px;
+    }
+
+    .help-text p {
+        font-size: 1.1rem;
+        margin-left: 0;
+        text-align: center;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 0 30px;
+    }
+
+    .right-area {
+        align-items: flex-start;
+    }
+
+    .help p {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+

@@ -1,0 +1,455 @@
+.wish-subs {
+    background: #f7f9fb;
+    padding: 40px 80px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Title */
+.wish-subs .page-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 80px;
+}
+
+/* Layout */
+.wish-subs .premium-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Card */
+.wish-subs .premium-card {
+    background: #fff;
+    width: 55%;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 8px 8px 15px rgba(0,0,0,0.15);
+}
+
+/* Header */
+.wish-subs .card-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 100px;
+    margin-left: 20px;
+
+    
+}
+
+.wish-subs .card-header h3 {
+    font-size: 24px;
+}
+
+.wish-subs .trial-badge {
+    background: #1e90ff;
+    color: #ededed;
+    padding: 8px 15px;
+    border-radius: 6px;
+    letter-spacing: 1.5px;
+    font-size: 0.8rem;
+    
+}
+
+/* Price */
+.wish-subs .price {
+    color: #1e90ff;
+    font-size: 1.3rem;
+    margin: 25px 0;
+    letter-spacing: 1.5px;
+    margin-left: 20px;
+
+
+}
+
+/* Button (anchor) */
+.wish-subs .subscribe-btn {
+    display: inline-block;
+    background: #ff3b30;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin-bottom: 30px;
+    transition: 0.3s ease;
+}
+
+.wish-subs .subscribe-btn:hover {
+    background: #e63228;
+}
+
+/* Features */
+.wish-subs .features {
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.wish-subs .features li {
+    margin: 12px 0;
+    font-size: 0.8rem;
+    position: relative;
+    padding-left: 35px;
+    font-weight: 550;
+}
+
+.wish-subs .features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background: #4caf50;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 20px;
+    font-size: 14px;
+}
+
+/* Trainer */
+.wish-subs .trainer {
+    color: #ff3b30;
+    font-size: 26px;
+}
+
+.wish-subs .trainer span {
+    font-weight: 550;
+}
+
+/* Right Section */
+.wish-subs .included {
+    width: 35%;
+}
+
+.wish-subs .included h2 {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    
+}
+
+.wish-subs .included ul {
+    list-style: none;
+}
+
+.wish-subs .included li {
+    font-size: 1.1rem;
+    margin: 25px 0;
+    padding-left: 40px;
+    position: relative;
+}
+
+.wish-subs .included li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 22px;
+    height: 22px;
+    background: #4caf50;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 22px;
+    
+}
+
+.wish-subs .btn-ftrs{
+    margin-left: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 140px;
+    margin-top: -20px;
+}
+
+
+
+
+
+/* Container */
+.payment-box {
+    width: 320px;
+    background: #fff;
+    padding: 18px 20px;
+    margin: 50px auto;
+    font-family: "Courier New", monospace;
+
+}
+
+
+
+
+
+/* Header */
+.payment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.payment-header h2 {
+    font-size: 26px;
+}
+
+/* Arrow */
+.arrow {
+    font-size: 24px;
+    transition: transform 0.3s ease;
+}
+
+/* Dropdown items hidden initially */
+.payment-item {
+    display: none;
+    margin-top: 25px;
+    font-size: 20px;
+    color: #000;
+    text-decoration: none;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Icons */
+.payment-item img {
+    width: 38px;
+}
+
+
+
+
+/* Form container */
+.payment-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+    column-gap: 120px;
+    row-gap: 60px;
+    width: 800px;
+    padding: 40px;
+    margin: 50px 270px;
+}
+
+/* Form group */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/* Input fields */
+.form-group input {
+    height: 55px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    padding: 0px 70px;
+    font-size: 18px;
+    outline: none;
+}
+
+/* Button container */
+.btn-wrapper {
+    grid-column: 2;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+/* Proceed button */
+.btn-wrapper button {
+    background: #ff3b30;
+    color: #fff;
+    border: none;
+    padding: 14px 45px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-wrapper button:hover {
+    background: #e63228;
+}
+
+
+/* Proceed button (example placement) */
+.proceed-btn {
+    background: #ff3b30;
+    color: #fff;
+    border: none;
+    padding: 14px 45px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 100px;
+}
+
+/* Overlay */
+.success-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(255,255,255,0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    width: 1100px;
+    margin-left: 300px;
+    margin-top: 30px;
+    
+}
+
+/* Success box */
+.success-box {
+    text-align: center;
+}
+
+/* Circle */
+.circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 10px solid #ff3b30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    margin: 0 auto 30px;
+    color: #000;
+}
+
+/* Text */
+.success-box h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.success-box p {
+    font-size: 24px;
+}
+@media (max-width: 768px) {
+
+    /* Main container */
+    .wish-subs {
+        padding: 20px;
+    }
+
+    .wish-subs .page-title {
+        font-size: 22px;
+        margin-bottom: 40px;
+    }
+
+    /* Layout stack */
+    .wish-subs .premium-section {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /* Card */
+    .wish-subs .premium-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    /* Header */
+    .wish-subs .card-header {
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 0;
+        align-items: flex-start;
+    }
+
+    .wish-subs .price {
+        margin-left: 0;
+        font-size: 1.1rem;
+    }
+
+    /* Buttons */
+    .wish-subs .btn-ftrs {
+        flex-direction: column;
+        gap: 20px;
+        margin-left: 0;
+        align-items: flex-start;
+    }
+
+    /* Included section */
+    .wish-subs .included {
+        width: 100%;
+    }
+
+    .wish-subs .included h2 {
+        margin-left: 0;
+        font-size: 1rem;
+    }
+
+    /* Payment box */
+    .payment-box {
+        width: 100%;
+        margin: 30px auto;
+    }
+
+    /* Form */
+    .payment-form {
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin: 30px auto;
+        column-gap: 0;
+        row-gap: 30px;
+        padding: 20px;
+    }
+
+    .form-group input {
+        padding: 0 20px;
+        font-size: 16px;
+    }
+
+    /* Button */
+    .btn-wrapper {
+        grid-column: 1;
+        justify-content: center;
+    }
+
+    /* Success overlay */
+    .success-overlay {
+        width: 100%;
+        margin: 0;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1366px) {
+
+    .wish-subs {
+        padding: 30px 50px;
+    }
+
+    .wish-subs .premium-card {
+        width: 60%;
+    }
+
+    .wish-subs .included {
+        width: 35%;
+    }
+
+    .wish-subs .card-header {
+        gap: 60px;
+    }
+
+    /* Form */
+    .payment-form {
+        width: 90%;
+        margin: 40px auto;
+        column-gap: 80px;
+    }
+
+    .success-overlay {
+        width: 100%;
+        margin: 0;
+    }
+}

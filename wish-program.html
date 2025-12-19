@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness-Program</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style_fitness_home.css">
+    <link rel="stylesheet" href="CSS/style_logged_in_home.css">
+    <link rel="stylesheet" href="CSS/style_wish_program.css">
+
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Fitness Center">
+        </div>
+
+        <!-- Menu -->
+        <div class="mid">
+            <nav class="menu">
+                <a href="fitness_home.html">Home</a>
+                <a href="home_program.html">Programs</a>
+                <a href="tracking-home-weekly.html">Tracking</a>
+                <a href="subscription.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact_us.html">Contact us</a>
+            </nav>
+
+
+            <div class="search-box">
+                <input type="text" placeholder="Search programs" onfocus="this.placeholder='Weightloss Program'"
+                    onblur="this.placeholder='Search programs'">
+                <img src="images/lens.png" alt="Search">
+            </div>
+        </div>
+
+
+        <div class="nav-icons">
+
+            <!-- Profile with dropdown -->
+            <div class="profile-wrapper">
+                <img src="images/profile_pic.png" class="nav-profile" id="profileIcon" alt="Profile">
+
+                <!-- Dropdown -->
+                <div class="profile-dropdown" id="profileDropdown">
+                    <h4>My Accounts</h4>
+                    <ul>
+                        <li><a href="personal-info.html">Personal Information</a></li>
+                        <li><a href="prog_subs.html">My Program</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html" class="logout">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Wishlist -->
+            <a href="wishlist.html">
+                <img src="images/wish.png" alt="Wishlist" class="nav-icon">
+            </a>
+
+            <!-- Notification -->
+            <!-- Notification Bell -->
+            <div class="notification-wrapper">
+                <img src="images/noti.png" alt="Notification" class="nav-icon" id="bellIcon">
+
+                <!-- Notification Popup -->
+                <div class="notification-popup" id="notificationPopup">
+                    <h3>Program Notification Messages</h3>
+
+                    <div class="notification-item">
+                        <strong>1. New program Available</strong>
+                        <p>New program Alert!</p>
+                        <p>
+                            “Advanced fitnesswellness Techniques” is now live.
+                            Start learning the latest in worldwide and user flows today.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+    </header>
+    <div class="wish-program">
+
+
+
+        <div class="container">
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <h3>Types of Program</h3>
+                <label><input type="checkbox" checked style="background-color: black;"> Weight loss</label>
+                <label><input type="checkbox"> Muscle gain</label>
+                <label><input type="checkbox"> Flexibility Mindfulness</label>
+                <label><input type="checkbox"> Endurance</label>
+                <label><input type="checkbox"> General Fitness</label>
+                <label><input type="checkbox"> Strength training</label>
+
+                <h3>Program Type</h3>
+                <label><input type="radio" name="ptype" checked > Daily workouts</label>
+                <label><input type="radio" name="ptype"> Personal Training</label>
+                <label><input type="radio" name="ptype"> Corporate Wellness</label>
+
+                <label><input type="radio" name="ptype"> Video Based session</label>
+                <label><input type="radio" name="ptype"> Home workouts</label>
+
+                <h3>Duration</h3>
+                <label><input type="radio" name="duration" checked> 7 Days</label>
+                <label><input type="radio" name="duration"> 14 Days</label>
+                <label><input type="radio" name="duration"> 30 Days</label>
+                <label><input type="radio" name="duration"> 3 Months</label>
+                <label><input type="radio" name="duration"> On going</label>
+
+
+                <h3>Subscription type</h3>
+                <label><input type="checkbox"> Basic Plan</label>
+                <label><input type="checkbox"> Premium Plan</label>
+                <label><input type="checkbox"> Standard Plan</label>
+
+                <h3>Ratings</h3>
+                <label><input type="radio" name="rate"> 5 Star ★★★★★</label>
+                <label><input type="radio" name="rate"> 4 Star & above</label>
+
+                <button class="filter-btn">Submit</button>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="cards">
+
+                <!-- Card-1 -->
+                <div class="card">
+                    <div class="img-box">
+                        <img src="images/wt-loss-4.jpg" alt="">
+                        <span class="heart">❤</span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+                <!-- card-2 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss-5.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+                <!-- card-3 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss-6.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+                <!-- card-4-1 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wi-pg-4.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Personal Training</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+                <!-- card-4 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss-7.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+                <!-- card-5 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss-8.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+                <!-- card-6 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss-9.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+                <!-- card-8-1 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wi-pg-8.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+                <!-- card-7 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss-1.jpg"></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+                <!-- card-8 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss-2.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+                <!-- card-9 -->
+                <div class="card">
+                    <div class="img-box"><img src="images/wt-loss -3.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Weight loss program</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+                 <div class="card">
+                    <div class="img-box"><img src="images/wi-pg-12.jpg"><span
+                            class="heart">❤</span></div>
+                    <div class="card-content">
+                        <h4>Personal Training</h4>
+                        <p>6 weeks</p>
+                        <p>Daily 1 hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">₹2500 / Month</p>
+                        <button><a href="subscription.html">Subscribe</a></button>
+                    </div>
+                </div>
+
+               
+
+            </main>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="footer-top">
+
+            <!-- Logo -->
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="Fitness Center">
+            </div>
+
+            <div class="mid-foot">
+                <div class="mid-up">
+
+                    <!-- About Us -->
+                    <div class="footer-col">
+                        <h3>About Us</h3>
+                        <p>Who We Are</p>
+                        <p>Our Mission</p>
+                        <p>How It Works</p>
+                        <p>Success</p>
+                        <p>Courses</p>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <p>Browse</p>
+                        <p>Packages</p>
+                        <p>Categories</p>
+                        <p>Support</p>
+                        <p>Blog</p>
+                    </div>
+
+                    <!-- Feature -->
+                    <div class="footer-col">
+                        <h3>Feature</h3>
+                        <p>HIIT</p>
+                        <p>Strength Yoga</p>
+                        <p>Cardio</p>
+                        <p>Cycling</p>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="footer-col">
+                        <h3>Contact & Social</h3>
+                        <p>123 saik Street, Chennai, TN</p>
+                        <p>+91-7867980-688</p>
+                        <p>Fitness@Fitnesscenter.com</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p style="text-shadow: 1px 1px 10px black;">© 2025 Fitness center. All rights reserved.</p>
+                    <p><strong>Terms & Conditions</strong> | <strong>Privacy Policy</strong></p>
+                </div>
+            </div>
+            <div class="right-foot">
+                <!-- Image -->
+                <div class="footer-image">
+                    <img src="images/dumbell.png" alt="Workout">
+                </div>
+
+
+                <!-- Social Icons -->
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <img src="images/yt.png" alt="YouTube">
+                        <img src="images/google.png" alt="Google">
+                        <img src="images/fb.png" alt="Facebook">
+                        <img src="images/twit.png" alt="Twitter">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom -->
+
+    </footer>
+
+    <script>
+        const profileIcon = document.getElementById("profileIcon");
+        const dropdown = document.getElementById("profileDropdown");
+
+        profileIcon.addEventListener("click", (e) => {
+            e.stopPropagation();
+            dropdown.style.display =
+                dropdown.style.display === "block" ? "none" : "block";
+        });
+
+        document.addEventListener("click", () => {
+            dropdown.style.display = "none";
+        });
+    </script>
+
+    <script>
+        const bellIcon = document.getElementById("bellIcon");
+        const notificationPopup = document.getElementById("notificationPopup");
+
+        bellIcon.addEventListener("click", (e) => {
+            e.stopPropagation();
+
+            notificationPopup.style.display =
+                notificationPopup.style.display === "block" ? "none" : "block";
+
+            // close profile dropdown if open
+            dropdown.style.display = "none";
+        });
+
+        notificationPopup.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+
+        document.addEventListener("click", () => {
+            notificationPopup.style.display = "none";
+        });
+    </script>
+
+    <script>
+    document.querySelectorAll('.heart').forEach(heart => {
+        heart.addEventListener('click', () => {
+            heart.classList.toggle('active');
+        });
+    });
+</script>
+
+
+
+
+
+</body>
+
+</html>

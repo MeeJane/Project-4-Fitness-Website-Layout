@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style_fitness_home.css">
+    <link rel="stylesheet" href="CSS/style_logged_in_home.css">
+    <link rel="stylesheet" href="CSS/style_tracking.css">
+
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Fitness Center">
+        </div>
+
+        <!-- Menu -->
+        <div class="mid">
+            <nav class="menu">
+                <a href="fitness_home.html">Home</a>
+                <a href="home_program.html">Programs</a>
+                <a href="tracking-home-weekly.html">Tracking</a>
+                <a href="subscription.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact_us.html">Contact us</a>
+            </nav>
+
+
+            <div class="search-box">
+                <input type="text" placeholder="Search programs" onfocus="this.placeholder='Weightloss Program'"
+                    onblur="this.placeholder='Search programs'">
+                <img src="images/lens.png" alt="Search">
+            </div>
+        </div>
+
+
+        <div class="nav-icons">
+
+            <!-- Profile with dropdown -->
+            <div class="profile-wrapper">
+                <img src="images/profile_pic.png" class="nav-profile" id="profileIcon" alt="Profile">
+
+                <!-- Dropdown -->
+                <div class="profile-dropdown" id="profileDropdown">
+                    <h4>My Accounts</h4>
+                    <ul>
+                        <li><a href="personal-info.html">Personal Information</a></li>
+                        <li><a href="prog_subs.html">My Program</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html" class="logout">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Wishlist -->
+            <a href="wishlist.html">
+                <img src="images/wish.png" alt="Wishlist" class="nav-icon">
+            </a>
+
+            <!-- Notification -->
+            <!-- Notification Bell -->
+            <div class="notification-wrapper">
+                <img src="images/noti.png" alt="Notification" class="nav-icon" id="bellIcon">
+
+                <!-- Notification Popup -->
+                <div class="notification-popup" id="notificationPopup">
+                    <h3>Program Notification Messages</h3>
+
+                    <div class="notification-item">
+                        <strong>1. New program Available</strong>
+                        <p>New program Alert!</p>
+                        <p>
+                            “Advanced fitnesswellness Techniques” is now live.
+                            Start learning the latest in worldwide and user flows today.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+    </header>
+
+    <div class="tracking">
+        <div class="intro-track">
+            <h2>Weekly Progress Tracking</h2>
+            <img src="images/track-week.png" alt="weekly progress">
+        </div>
+
+        <div class="radio-sect">
+            <section class="features">
+                <div class="features-grid">
+
+                    <a href="tracking-daily.html" class="feature">
+                        <span class="radio"></span>
+                        <span class="text">Daily Guided Workouts</span>
+                    </a>
+
+                    <a href="tracking-nutrition.html" class="feature">
+                        <span class="radio"></span>
+                        <span class="text">Nutrition & Meal Plans</span>
+                    </a>
+
+                    <a href="tracking-home-weekly.html" class="feature active center">
+                        <span class="radio checked"></span>
+                        <span class="text">Weekly Progress Tracking</span>
+                    </a>
+
+                    <a href="tracking-motive.html" class="feature">
+                        <span class="radio"></span>
+                        <span class="text">Motivational Challenges</span>
+                    </a>
+
+                    <!-- LAST ITEM — NOT ANCHOR -->
+                    <div class="feature">
+                        <span class="radio"></span>
+                        <span class="text">Expert Tips & Coaching</span>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+        <div class="bottom-track">
+            <div class="weekly-wrapper">
+
+                <!-- Page Title -->
+                <h1 class="weekly-page-title">Weekly Progress Tracking</h1>
+
+                <!-- Main Layout -->
+                <div class="weekly-layout">
+
+                    <!-- LEFT SIDE -->
+                    <div class="weekly-left">
+
+                        <!-- Section 1 -->
+                        <div class="weekly-section">
+                            <h2 class="weekly-section-title">Initial Assessment &amp; Goal Setting</h2>
+                            <ul class="weekly-list">
+                                <li><span class="weekly-tick"></span>Baseline fitness test (strength, endurance,
+                                    flexibility)</li>
+                                <li><span class="weekly-tick"></span>Body measurements (weight, BMI, waist/hip ratio)
+                                </li>
+                                <li><span class="weekly-tick"></span>Personalized goal setup (e.g., lose 5kg in 4 weeks)
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Section 2 -->
+                        <div class="weekly-section">
+                            <h2 class="weekly-section-title weekly-mono">Performance Milestones</h2>
+                            <ul class="weekly-list">
+                                <li><span class="weekly-tick"></span>7-day streaks</li>
+                                <li><span class="weekly-tick"></span>New personal records (e.g., 30-min HIIT without
+                                    stopping)</li>
+                                <li><span class="weekly-tick"></span>Nutrition adherence for 5 consecutive days</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="weekly-right">
+                        <img src="images/track-chart.png" alt="Weekly Progress Chart" class="weekly-image">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="footer-top">
+
+            <!-- Logo -->
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="Fitness Center">
+            </div>
+
+            <div class="mid-foot">
+                <div class="mid-up">
+
+                    <!-- About Us -->
+                    <div class="footer-col">
+                        <h3>About Us</h3>
+                        <p>Who We Are</p>
+                        <p>Our Mission</p>
+                        <p>How It Works</p>
+                        <p>Success</p>
+                        <p>Courses</p>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <p>Browse</p>
+                        <p>Packages</p>
+                        <p>Categories</p>
+                        <p>Support</p>
+                        <p>Blog</p>
+                    </div>
+
+                    <!-- Feature -->
+                    <div class="footer-col">
+                        <h3>Feature</h3>
+                        <p>HIIT</p>
+                        <p>Strength Yoga</p>
+                        <p>Cardio</p>
+                        <p>Cycling</p>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="footer-col">
+                        <h3>Contact & Social</h3>
+                        <p>123 saik Street, Chennai, TN</p>
+                        <p>+91-7867980-688</p>
+                        <p>Fitness@Fitnesscenter.com</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p style="text-shadow: 1px 1px 10px black;">© 2025 Fitness center. All rights reserved.</p>
+                    <p><strong>Terms & Conditions</strong> | <strong>Privacy Policy</strong></p>
+                </div>
+            </div>
+            <div class="right-foot">
+                <!-- Image -->
+                <div class="footer-image">
+                    <img src="images/dumbell.png" alt="Workout">
+                </div>
+
+
+                <!-- Social Icons -->
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <img src="images/yt.png" alt="YouTube">
+                        <img src="images/google.png" alt="Google">
+                        <img src="images/fb.png" alt="Facebook">
+                        <img src="images/twit.png" alt="Twitter">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom -->
+
+    </footer>
+
+    <script>
+        const profileIcon = document.getElementById("profileIcon");
+        const dropdown = document.getElementById("profileDropdown");
+
+        profileIcon.addEventListener("click", (e) => {
+            e.stopPropagation();
+            dropdown.style.display =
+                dropdown.style.display === "block" ? "none" : "block";
+        });
+
+        document.addEventListener("click", () => {
+            dropdown.style.display = "none";
+        });
+    </script>
+
+    <script>
+        const bellIcon = document.getElementById("bellIcon");
+        const notificationPopup = document.getElementById("notificationPopup");
+
+        bellIcon.addEventListener("click", (e) => {
+            e.stopPropagation();
+
+            notificationPopup.style.display =
+                notificationPopup.style.display === "block" ? "none" : "block";
+
+            // close profile dropdown if open
+            dropdown.style.display = "none";
+        });
+
+        notificationPopup.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+
+        document.addEventListener("click", () => {
+            notificationPopup.style.display = "none";
+        });
+    </script>
+
+
+
+
+
+</body>
+
+</html>

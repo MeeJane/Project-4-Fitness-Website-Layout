@@ -1,0 +1,217 @@
+
+
+.pwd-manage {
+    background: #f8f8f8;
+    padding: 40px;
+}
+
+/* Title */
+.pwd-manage .page-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+/* Layout */
+.pwd-manage .account-container {
+    display: flex;
+    gap: 100px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* LEFT MENU */
+.pwd-manage .account-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-left: 50px;
+    margin-top: 30px;
+
+}
+
+.pwd-manage .menu-item {
+    width: 362px;
+    padding: 30px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 22px;
+    color: black;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #333;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.6);
+}
+
+.pwd-manage .menu-item.active {
+    background: #ff3b30;
+    color: white;
+    border: 1px solid black
+}
+
+/* RIGHT FORM */
+.pwd-manage .password-form {
+    flex: 1;
+}
+
+.pwd-manage .field {
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.pwd-manage .field label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 20px;
+    margin-left: 40px;
+    color: #323131;
+}
+
+.pwd-manage .field input {
+    width: 80%;
+    padding: 20px;
+    background: #ff3b30;
+    border-radius: 20px;
+    border: none;
+    font-size: 18px;
+    color: white;
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+.pwd-manage .field input::placeholder {
+    color: #ffecec;
+}
+
+/* Forget Password */
+.pwd-manage .forgot {
+    position: absolute;
+    right: 140px;
+    top: 110px;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+/* Update Button */
+.pwd-manage .update-btn {
+    margin-top: 10px;
+    padding: 18px 50px;
+    background: #ff3b30;
+    border: none;
+    border-radius: 18px;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+    font-weight: 400;
+}
+@media (max-width: 768px) {
+
+    .pwd-manage {
+        padding: 20px;
+    }
+
+    /* Title */
+    .pwd-manage .page-title {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    /* Layout stack */
+    .pwd-manage .account-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /* Menu */
+    .pwd-manage .account-menu {
+        margin-left: 0;
+        margin-top: 0;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .pwd-manage .menu-item {
+        width: 100%;
+        max-width: 320px;
+        font-size: 18px;
+        padding: 20px;
+    }
+
+    /* Form */
+    .pwd-manage .password-form {
+        width: 100%;
+    }
+
+    .pwd-manage .field label {
+        margin-left: 0;
+        font-size: 16px;
+    }
+
+    .pwd-manage .field input {
+        width: 100%;
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    /* Forgot password */
+    .pwd-manage .forgot {
+        position: static;
+        display: block;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: right;
+    }
+
+    /* Button */
+    .pwd-manage .update-btn {
+        width: 100%;
+        font-size: 18px;
+        padding: 14px;
+        margin-top: 20px;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1366px) {
+
+    .pwd-manage {
+        padding: 30px;
+    }
+
+    .pwd-manage .page-title {
+        font-size: 30px;
+    }
+
+    .pwd-manage .account-container {
+        gap: 70px;
+    }
+
+    .pwd-manage .account-menu {
+        margin-left: 20px;
+    }
+
+    .pwd-manage .menu-item {
+        width: 320px;
+        font-size: 20px;
+        padding: 25px;
+    }
+
+    .pwd-manage .field label {
+        font-size: 18px;
+    }
+
+    .pwd-manage .field input {
+        width: 90%;
+        font-size: 17px;
+    }
+
+    .pwd-manage .forgot {
+        right: 40px;
+        top: 100px;
+        font-size: 18px;
+    }
+
+    .pwd-manage .update-btn {
+        font-size: 20px;
+        padding: 16px 45px;
+    }
+}

@@ -1,0 +1,193 @@
+
+
+.logout {
+    background: #f8f8f8;
+    padding: 40px;
+    margin-bottom: 50px;
+}
+
+/* Page Title */
+.page-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+    color: black;
+    font-weight: 400;
+}
+
+/* Layout */
+.account-container {
+    display: flex;
+    gap: 100px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* LEFT MENU */
+.account-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-left: 50px;
+    margin-top: 30px;
+
+}
+
+.menu-item {
+    width: 362px;
+    padding: 30px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 550;
+    color: black;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #333;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.6);
+}
+
+.menu-item.active {
+    background: #ff3b30;
+    color: white;
+    border: none;
+}
+
+/* RIGHT CONTENT */
+.logout-content {
+    flex: 1;
+    padding-top: 40px;
+    margin-left: 30px;
+    margin-top: 30px;
+
+}
+
+.logout-content h2 {
+    font-size: 34px;
+    margin-bottom: 30px;
+    color: black;
+    font-weight: 400;
+    
+}
+
+.logout-content p {
+    font-size: 22px;
+    color: #555;
+    margin-bottom: 60px;
+    margin-left: 30px;
+}
+
+/* Logout Button */
+.logout-btn {
+    padding: 22px 70px;
+    font-size: 22px;
+    background: #ff3b30;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 60px;
+
+    
+}
+@media (max-width: 768px) {
+
+    .logout {
+        padding: 20px;
+    }
+
+    .page-title {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    /* Layout stack */
+    .account-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /* Menu */
+    .account-menu {
+        margin-left: 0;
+        margin-top: 0;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .menu-item {
+        width: 100%;
+        max-width: 320px;
+        font-size: 18px;
+        padding: 22px;
+    }
+
+    /* Content */
+    .logout-content {
+        margin-left: 0;
+        margin-top: 0;
+        padding-top: 10px;
+        text-align: center;
+    }
+
+    .logout-content h2 {
+        font-size: 24px;
+    }
+
+    .logout-content p {
+        font-size: 16px;
+        margin-left: 0;
+        margin-bottom: 40px;
+    }
+
+    /* Button */
+    .logout-btn {
+        width: 100%;
+        max-width: 280px;
+        padding: 16px;
+        font-size: 18px;
+        margin-left: 0;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1366px) {
+
+    .logout {
+        padding: 30px;
+    }
+
+    .page-title {
+        font-size: 28px;
+    }
+
+    .account-container {
+        gap: 70px;
+    }
+
+    .account-menu {
+        margin-left: 20px;
+    }
+
+    .menu-item {
+        width: 320px;
+        font-size: 20px;
+        padding: 26px;
+    }
+
+    .logout-content {
+        margin-left: 0;
+    }
+
+    .logout-content h2 {
+        font-size: 30px;
+    }
+
+    .logout-content p {
+        font-size: 20px;
+    }
+
+    .logout-btn {
+        padding: 18px 60px;
+        font-size: 20px;
+    }
+}
+

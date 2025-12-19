@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="CSS/style_register.css">
+</head>
+
+<body>
+
+    <div class="register-wrapper">
+
+        <!-- Left Card -->
+        <div class="register-card">
+
+            <span class="register-close">×</span>
+
+            <h2 class="register-title">Register Free !</h2>
+
+            <input type="email" class="register-input" placeholder="Enter your e-mail">
+            <input type="password" class="register-input" placeholder="Password">
+
+            <div class="register-row">
+                <button class="register-btn" onclick="loginSuccess()">Login</button>
+                <a href="#" class="register-forgot">Forget your password?</a>
+            </div>
+
+            <div class="register-divider">
+                <span></span>
+                <p>Sign Up Using</p>
+                <span></span>
+            </div>
+
+            <div class="register-social-box">
+                <img src="images/reg-G.png" alt="Google">
+                <img src="images/reg-fb.png" alt="Facebook">
+                <img src="images/reg-ig.png" alt="Instagram">
+                <img src="images/reg-twit.png" alt="Twitter">
+            </div>
+
+            <p class="register-bottom-text">
+                Don’t have an account ?
+                <a href="create_account.html">Create New Account</a>
+            </p>
+
+        </div>
+
+        <!-- Right Image -->
+        <div class="register-image"></div>
+
+    </div>
+
+    <div class="register-wrapper">
+
+
+        <div class="login-success" id="loginSuccess">
+            <h2>Login Successfully</h2>
+        </div>
+        
+    </div>
+
+    <script>
+        function loginSuccess() {
+            const successBox = document.getElementById("loginSuccess");
+
+            // show success screen
+            successBox.classList.add("show");
+
+            // wait 1.5 seconds then redirect
+            setTimeout(() => {
+                window.location.href = "logged_in_home.html"; // home page
+            }, 1500);
+        }
+    </script>
+
+
+
+</body>
+
+</html>
